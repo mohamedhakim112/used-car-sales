@@ -1,0 +1,11 @@
+Car Type,Gearbox,Sales,Revenue,MeanDays
+Convertible,Automatic,84,731702,867.77
+Convertible,Manual,78,669552,880.79
+Hatchback,Automatic,323,1968231,811.59
+Hatchback,Manual,356,2123340,755.85
+SUV,Automatic,341,2546743,812.38
+SUV,Manual,320,2397096,926.8
+Sedan,Automatic,164,1053396,818.34
+Sedan,Manual,139,880379,773.51
+Truck,Automatic,178,1254723,968.02
+Truck,Manual,183,1252599,741.98
